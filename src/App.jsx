@@ -113,7 +113,7 @@ function App() {
 <section id="about">
   <div className="hero-badge">
     <span className="dot-live"></span>
-    &gt; open_to_work :: SDE roles @ MNCs
+    &gt; open_to_work :: SDE roles
   </div>
   <h1 className="hero-title">
     <span className="hi">// hi there, I'm</span>
